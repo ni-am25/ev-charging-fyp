@@ -1,0 +1,5 @@
+model,accuracy,precision_busy,recall_busy,f1_busy,roc_auc
+Always available,0.865,0.0,0.0,0.0,0.5
+Persistence (same as now),0.905,0.648,0.649,0.649,0.797
+Historical average,0.649,0.222,0.639,0.329,0.697
+Random Forest,0.858,0.483,0.754,0.589,0.893
